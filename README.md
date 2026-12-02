@@ -2,7 +2,8 @@
   <a href="https://veer-sanghvi.github.io/IQCR/"><img src="assets/readme/banner.png" alt="IQCR banner: the ABB IRB 120 arm reaching a machined flange target at the 120 mm standoff, drawn as an engineering sheet with link dimensions from the DH table" width="100%"></a>
 </p>
 
-# IQCR: Inspection and Quality Control Robots
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/wordmark-dark.png"><img src="assets/readme/wordmark-light.png" alt="IQCR" height="56"></picture></h1>
+<p align="center"><b>Inspection and Quality Control Robots</b></p>
 
 Live 3D simulation of an ABB IRB 120 six-axis arm and its inverse-kinematics solver, running client-side in the browser.
 
