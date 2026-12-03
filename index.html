@@ -143,6 +143,10 @@ body{
 }
 .showpiece-tag span{color:var(--ink-2); font-weight:600;}
 .showpiece-tag b{color:var(--ink); font-weight:500; white-space:pre;}
+.showpiece-brand{position:absolute; left:clamp(16px,4vw,48px); top:clamp(18px,3.5vw,40px); margin:0; display:flex; flex-direction:column; gap:8px; pointer-events:none; z-index:1;}
+.showpiece-brand img{display:block; height:clamp(32px,4.5vw,52px); width:auto;}
+.showpiece-brand span{font-family:var(--font-mono); font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-2);}
+  @media (max-width:640px){ .showpiece-brand{top:128px; gap:6px;} .showpiece-brand img{height:26px;} .showpiece-brand span{font-size:11px;} }
 .showpiece-copy{position:absolute; left:clamp(16px,4vw,48px); bottom:clamp(18px,3.5vw,40px); max-width:min(58ch, 70vw); pointer-events:none;}
 .showpiece-copy .kicker{margin-bottom:8px;}
 .showpiece-title{
@@ -356,6 +360,7 @@ footer .rule{height:1px; background:var(--border); margin-bottom:var(--space-xl)
       <div class="showpiece-tag" data-joint><span>J5</span><b>+0.0°</b></div>
       <div class="showpiece-tag" data-joint><span>J6</span><b>+0.0°</b></div>
     </div>
+    <p class="showpiece-brand"><img src="assets/readme/wordmark-dark.png" alt="IQCR"><span>Inspection and Quality Control Robots</span></p>
     <div class="showpiece-copy">
       <p class="kicker">Live kinematics</p>
       <p class="showpiece-title">ABB IRB 120, six axes, solved in your browser</p>
